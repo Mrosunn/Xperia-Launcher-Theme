@@ -1,0 +1,13 @@
+{
+  "android": 13,
+  "assets": {
+    "SHA256SUMS": "5840ded9967dc0830270faba8b65a44927940a1e077aa448183bbf20593cb7d6",
+    "XperiaLauncherTheme-0.5.1-Magisk.zip": "0e9f371df1e70383215d3c692576e03620e97793f179a012da7ae395750f8655"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "xperia_launcher_theme",
+  "project": "Xperia-Launcher-Theme",
+  "version": "0.5.1"
+}
